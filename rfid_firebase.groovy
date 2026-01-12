@@ -28,7 +28,7 @@
   #define WIFI_PASSWORD ""
 
   // Firebase credentials (thay bằng của bạn)
-  #define API_KEY ""
+  #define API_KEY "1"
   #define DATABASE_URL ""  // Ví dụ: https://your-project.firebaseio.com
 
   // Firebase objects
